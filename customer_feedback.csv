@@ -1,0 +1,151 @@
+Customer_ID,Date,Category,Rating,Feedback,Recommend
+CUST-001,2026-05-06,Delivery,4,Easy website experience.,Yes
+CUST-002,2026-02-14,Delivery,3,The process was acceptable.,No
+CUST-003,2026-04-30,Delivery,1,Customer support did not resolve my issue.,No
+CUST-004,2026-04-12,Delivery,4,Overall a positive experience.,Yes
+CUST-005,2026-04-23,Website Experience,4,Good value for money.,Yes
+CUST-006,2026-03-23,Customer Support,4,Good product and helpful support.,Yes
+CUST-007,2026-03-21,Customer Support,4,Easy website experience.,Yes
+CUST-008,2026-02-17,Customer Support,3,"The experience was okay, but there is room to improve.",No
+CUST-009,2026-05-16,Customer Support,2,Not happy with the value for money.,No
+CUST-010,2026-03-05,Pricing,5,"Excellent value, I would recommend it.",Yes
+CUST-011,2026-10-10,Pricing,5,"Excellent service, very happy with the purchase.",Yes
+CUST-012,2026-10-23,Website Experience,3,The product works as expected.,Yes
+CUST-013,2026-05-29,Delivery,4,Delivery was quick and the product was good.,Yes
+CUST-014,2026-07-14,Product Quality,5,"Excellent service, very happy with the purchase.",Yes
+CUST-015,2026-07-09,Customer Support,3,Average service and average delivery.,No
+CUST-016,2026-11-08,Customer Support,3,"The experience was okay, but there is room to improve.",Yes
+CUST-017,2026-08-25,Product Quality,4,Delivery was quick and the product was good.,Yes
+CUST-018,2026-06-16,Website Experience,3,Average service and average delivery.,Yes
+CUST-019,2026-07-25,Delivery,3,The product works as expected.,No
+CUST-020,2026-04-19,Website Experience,1,The product arrived damaged.,No
+CUST-021,2026-03-15,Pricing,4,Good value for money.,Yes
+CUST-022,2026-10-03,Product Quality,3,The process was acceptable.,No
+CUST-023,2026-07-24,Pricing,5,"Excellent value, I would recommend it.",Yes
+CUST-024,2026-09-10,Product Quality,3,The process was acceptable.,Yes
+CUST-025,2026-11-18,Delivery,5,Great quality and fast delivery.,Yes
+CUST-026,2026-02-02,Pricing,2,Not happy with the value for money.,No
+CUST-027,2026-09-28,Website Experience,3,"Nothing special, but no major issue.",No
+CUST-028,2026-10-02,Delivery,5,"Excellent service, very happy with the purchase.",Yes
+CUST-029,2026-05-31,Customer Support,5,"Excellent service, very happy with the purchase.",Yes
+CUST-030,2026-05-15,Pricing,4,Good product and helpful support.,Yes
+CUST-031,2026-02-24,Product Quality,5,"Excellent value, I would recommend it.",Yes
+CUST-032,2026-11-08,Customer Support,5,"Excellent value, I would recommend it.",Yes
+CUST-033,2026-10-04,Customer Support,2,Support response was slow.,No
+CUST-034,2026-11-03,Website Experience,5,"Excellent service, very happy with the purchase.",Yes
+CUST-035,2026-07-05,Delivery,3,"The experience was okay, but there is room to improve.",No
+CUST-036,2026-02-10,Product Quality,3,The process was acceptable.,Yes
+CUST-037,2026-03-06,Delivery,5,"Excellent value, I would recommend it.",Yes
+CUST-038,2026-03-26,Pricing,2,Not happy with the value for money.,No
+CUST-039,2026-04-19,Website Experience,3,"Nothing special, but no major issue.",Yes
+CUST-040,2026-08-13,Pricing,4,Easy website experience.,Yes
+CUST-041,2026-05-07,Pricing,5,"Excellent service, very happy with the purchase.",Yes
+CUST-042,2026-10-29,Customer Support,3,"The experience was okay, but there is room to improve.",Yes
+CUST-043,2026-11-20,Delivery,4,Good product and helpful support.,Yes
+CUST-044,2026-06-19,Delivery,1,The delivery was very late and nobody informed me.,No
+CUST-045,2026-09-06,Product Quality,1,The product arrived damaged.,No
+CUST-046,2026-10-23,Product Quality,3,The process was acceptable.,No
+CUST-047,2026-04-08,Pricing,3,"Nothing special, but no major issue.",Yes
+CUST-048,2026-08-05,Pricing,2,Product quality could be better.,No
+CUST-049,2026-02-01,Delivery,4,Good product and helpful support.,Yes
+CUST-050,2026-05-08,Customer Support,4,Good product and helpful support.,Yes
+CUST-051,2026-03-13,Website Experience,2,The website is confusing to use.,No
+CUST-052,2026-05-08,Customer Support,4,Good value for money.,Yes
+CUST-053,2026-10-09,Delivery,5,Very easy shopping experience.,Yes
+CUST-054,2026-02-17,Website Experience,2,Delivery took longer than expected.,No
+CUST-055,2026-07-28,Product Quality,5,Great quality and fast delivery.,Yes
+CUST-056,2026-01-31,Product Quality,4,Good value for money.,Yes
+CUST-057,2026-05-16,Delivery,2,The website is confusing to use.,No
+CUST-058,2026-08-05,Pricing,5,Customer support was friendly and helpful.,Yes
+CUST-059,2026-03-21,Website Experience,4,Good value for money.,Yes
+CUST-060,2026-10-24,Product Quality,2,Delivery took longer than expected.,No
+CUST-061,2026-01-30,Delivery,5,Customer support was friendly and helpful.,Yes
+CUST-062,2026-09-29,Pricing,1,The price is too high for this quality.,No
+CUST-063,2026-04-06,Website Experience,2,Delivery took longer than expected.,No
+CUST-064,2026-07-26,Delivery,1,Customer support did not resolve my issue.,No
+CUST-065,2026-10-24,Website Experience,2,Support response was slow.,No
+CUST-066,2026-08-03,Website Experience,4,Good product and helpful support.,Yes
+CUST-067,2026-06-11,Website Experience,4,Overall a positive experience.,Yes
+CUST-068,2026-05-03,Product Quality,5,Customer support was friendly and helpful.,Yes
+CUST-069,2026-08-23,Product Quality,3,The product works as expected.,No
+CUST-070,2026-08-23,Delivery,5,"Excellent service, very happy with the purchase.",Yes
+CUST-071,2026-02-07,Website Experience,4,Good product and helpful support.,Yes
+CUST-072,2026-03-09,Website Experience,4,Easy website experience.,Yes
+CUST-073,2026-07-09,Delivery,5,Great quality and fast delivery.,Yes
+CUST-074,2026-06-04,Pricing,3,The process was acceptable.,Yes
+CUST-075,2026-02-23,Website Experience,4,Easy website experience.,Yes
+CUST-076,2026-03-01,Product Quality,5,Customer support was friendly and helpful.,Yes
+CUST-077,2026-05-20,Website Experience,5,Great quality and fast delivery.,Yes
+CUST-078,2026-04-15,Product Quality,3,The product works as expected.,No
+CUST-079,2026-02-17,Customer Support,4,Good product and helpful support.,Yes
+CUST-080,2026-01-02,Customer Support,4,Good product and helpful support.,Yes
+CUST-081,2026-03-24,Product Quality,3,The product works as expected.,No
+CUST-082,2026-01-05,Pricing,4,Overall a positive experience.,Yes
+CUST-083,2026-01-19,Product Quality,2,Not happy with the value for money.,No
+CUST-084,2026-03-17,Website Experience,5,"Excellent value, I would recommend it.",Yes
+CUST-085,2026-07-06,Delivery,4,Easy website experience.,Yes
+CUST-086,2026-04-18,Delivery,5,Customer support was friendly and helpful.,Yes
+CUST-087,2026-10-14,Delivery,4,Easy website experience.,Yes
+CUST-088,2026-03-21,Pricing,5,"Excellent value, I would recommend it.",Yes
+CUST-089,2026-04-01,Product Quality,5,Great quality and fast delivery.,Yes
+CUST-090,2026-06-20,Delivery,5,Great quality and fast delivery.,Yes
+CUST-091,2026-05-17,Pricing,5,Great quality and fast delivery.,Yes
+CUST-092,2026-01-20,Delivery,2,The website is confusing to use.,No
+CUST-093,2026-08-24,Product Quality,5,Great quality and fast delivery.,Yes
+CUST-094,2026-01-13,Product Quality,3,Average service and average delivery.,Yes
+CUST-095,2026-05-23,Customer Support,3,"The experience was okay, but there is room to improve.",No
+CUST-096,2026-06-19,Pricing,4,Overall a positive experience.,Yes
+CUST-097,2026-04-02,Delivery,5,Customer support was friendly and helpful.,Yes
+CUST-098,2026-02-25,Customer Support,4,Good product and helpful support.,Yes
+CUST-099,2026-08-12,Customer Support,4,Easy website experience.,Yes
+CUST-100,2026-07-17,Website Experience,4,Good product and helpful support.,Yes
+CUST-101,2026-01-23,Product Quality,5,Customer support was friendly and helpful.,Yes
+CUST-102,2026-10-03,Delivery,4,Overall a positive experience.,Yes
+CUST-103,2026-08-09,Product Quality,4,Easy website experience.,Yes
+CUST-104,2026-06-10,Customer Support,1,The price is too high for this quality.,No
+CUST-105,2026-09-17,Delivery,4,Easy website experience.,Yes
+CUST-106,2026-07-26,Pricing,3,The product works as expected.,No
+CUST-107,2026-07-14,Product Quality,4,Good value for money.,Yes
+CUST-108,2026-10-19,Product Quality,4,Overall a positive experience.,Yes
+CUST-109,2026-06-05,Website Experience,3,"The experience was okay, but there is room to improve.",No
+CUST-110,2026-06-14,Website Experience,3,The process was acceptable.,No
+CUST-111,2026-08-31,Product Quality,4,Overall a positive experience.,Yes
+CUST-112,2026-05-26,Product Quality,5,"Excellent service, very happy with the purchase.",Yes
+CUST-113,2026-02-17,Website Experience,4,Easy website experience.,Yes
+CUST-114,2026-04-26,Product Quality,5,Customer support was friendly and helpful.,Yes
+CUST-115,2026-01-24,Product Quality,5,"Excellent service, very happy with the purchase.",Yes
+CUST-116,2026-02-07,Pricing,3,The process was acceptable.,No
+CUST-117,2026-07-16,Website Experience,4,Delivery was quick and the product was good.,Yes
+CUST-118,2026-01-03,Product Quality,4,Delivery was quick and the product was good.,Yes
+CUST-119,2026-04-23,Delivery,5,Very easy shopping experience.,Yes
+CUST-120,2026-01-26,Website Experience,2,The website is confusing to use.,No
+CUST-121,2026-03-10,Delivery,4,Good value for money.,Yes
+CUST-122,2026-11-01,Website Experience,5,"Excellent value, I would recommend it.",Yes
+CUST-123,2026-09-16,Pricing,3,The process was acceptable.,No
+CUST-124,2026-03-23,Website Experience,5,Very easy shopping experience.,Yes
+CUST-125,2026-05-13,Pricing,5,Very easy shopping experience.,Yes
+CUST-126,2026-09-06,Customer Support,5,"Excellent value, I would recommend it.",Yes
+CUST-127,2026-02-09,Customer Support,4,Good value for money.,Yes
+CUST-128,2026-06-21,Product Quality,4,Easy website experience.,Yes
+CUST-129,2026-03-12,Website Experience,3,"The experience was okay, but there is room to improve.",Yes
+CUST-130,2026-02-02,Product Quality,3,Average service and average delivery.,No
+CUST-131,2026-08-01,Website Experience,4,Good value for money.,Yes
+CUST-132,2026-10-27,Pricing,1,The website checkout kept failing.,No
+CUST-133,2026-07-14,Delivery,5,"Excellent value, I would recommend it.",Yes
+CUST-134,2026-07-19,Customer Support,4,Easy website experience.,Yes
+CUST-135,2026-10-07,Pricing,5,"Excellent value, I would recommend it.",Yes
+CUST-136,2026-04-23,Product Quality,5,Very easy shopping experience.,Yes
+CUST-137,2026-07-19,Pricing,3,"The experience was okay, but there is room to improve.",No
+CUST-138,2026-08-28,Pricing,4,Delivery was quick and the product was good.,Yes
+CUST-139,2026-01-14,Website Experience,5,"Excellent value, I would recommend it.",Yes
+CUST-140,2026-01-14,Website Experience,5,"Excellent value, I would recommend it.",Yes
+CUST-141,2026-08-25,Pricing,2,Support response was slow.,No
+CUST-142,2026-06-17,Customer Support,2,The website is confusing to use.,No
+CUST-143,2026-07-14,Customer Support,3,The product works as expected.,No
+CUST-144,2026-02-11,Pricing,5,Customer support was friendly and helpful.,Yes
+CUST-145,2026-06-29,Website Experience,4,Good product and helpful support.,Yes
+CUST-146,2026-01-16,Delivery,3,"The experience was okay, but there is room to improve.",Yes
+CUST-147,2026-03-20,Delivery,2,Not happy with the value for money.,No
+CUST-148,2026-10-16,Pricing,3,"The experience was okay, but there is room to improve.",Yes
+CUST-149,2026-03-27,Customer Support,4,Easy website experience.,Yes
+CUST-150,2026-06-09,Delivery,4,Delivery was quick and the product was good.,Yes
